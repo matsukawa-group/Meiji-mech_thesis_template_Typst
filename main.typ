@@ -89,6 +89,9 @@
 // === 結論 ===
 #include "chapter/conclusion.typ"
 
+// === 生成 AI の利用に関する宣言 ===
+#include "chapter/declaration_AI.typ"
+
 // === 謝辞 ===
 #include "chapter/acknowledgement.typ"
 

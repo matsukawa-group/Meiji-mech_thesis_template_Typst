@@ -540,7 +540,7 @@
   ("year", (" ","(",all-return, "%year-doubling)", ", ", ("author","title","journal", "volume", "number"), "%year-doubling).")),
   ("volume", (none, "", all-bold, "", "", (), ".")),
   ("number", (none, "(", all-return, ")", "", (), ").")),
-  ("pages", (none, ", ", page-set-without-p, ", ", "", (), ".")),
+  ("pages", ("", ", ", page-set-without-p, ", ", "", ("year",), ".")),
   ("note", (none, " (", all-return, "), ", "", (), ").")),
   ("doi", (none, "DOI: ", doi-link, "", "", (), ".")),
   ("url", (none, "", url-link-if-no-doi, "", ", ", (), ".")),
@@ -553,7 +553,7 @@
   ("year", (" ","(",all-return, "%year-doubling)", ", ", ("author","title","journal", "volume", "number"), "%year-doubling).")),
   ("volume", (none, "", all-bold, "", "", (), ".")),
   ("number", (none, "(", all-return, ")", "", (), ").")),
-  ("pages", (none, ", ", page-set-without-p, ", ", "", (), ".")),
+  ("pages", ("", ", ", page-set-without-p, ", ", "", ("year",), ".")),
   ("note", (none, " (", all-return, "), ", "", (), ").")),
   ("doi", (none, "DOI: ", doi-link, "", "", (), ".")),
   ("url", (none, "", url-link-if-no-doi, "", ", ", (), ".")),
@@ -892,6 +892,9 @@
   bibtex-unpublished-en: bibtex-unpublished-en,
   bibtex-unpublished-ja: bibtex-unpublished-ja,
 )
+
+// #citep() の全角括弧版：……が報告されている（Matsukawa, 2023）．
+#let citepj = bib-style.bib-cite-func.with(bib-cite: ([（], bib-citep-default, [; ], [）]))
 // =================================================================
 
 

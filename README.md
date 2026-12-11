@@ -111,6 +111,7 @@ Meiji-mech_thesis_template_Typst/
 │   ├── acknowledgement.typ       # 謝辞
 │   ├── appendix.typ              # 付録
 │   ├── conclusion.typ            # 結論
+│   ├── declaration_AI.typ        # 生成 AI の利用に関する宣言
 │   ├── discussion.typ            # 考察
 │   ├── introduction.typ          # 序論
 │   ├── method.typ                # 計算手法・実験方法

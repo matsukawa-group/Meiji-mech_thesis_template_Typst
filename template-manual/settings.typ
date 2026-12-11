@@ -892,6 +892,9 @@
   bibtex-unpublished-en: bibtex-unpublished-en,
   bibtex-unpublished-ja: bibtex-unpublished-ja,
 )
+
+// #citep() の全角括弧版：……が報告されている（Matsukawa, 2023）．
+#let citepj = bib-style.bib-cite-func.with(bib-cite: ([（], bib-citep-default, [; ], [）]))
 // =================================================================
 
 

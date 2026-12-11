@@ -38,6 +38,10 @@ Vancouver 方式に変えても構いませんが，学位論文全体を通し�
 <sec:bib-cite>
 
 文献を文章中で引用する際の主なコマンドは以下の通りです．
+Harvard 方式の場合，`#citet()`, `#citep()`, `#citepj()` コマンドをよく使うと思います．
+#link("https://typst.app/universe/package/enja-bib/")[`enja-bib`] パッケージでは `#citepj()` コマンドが存在しません．
+`#citepj()` コマンドはこの学位論文テンプレート独自のコマンドです．
+`#citep()` で出力される括弧が半角括弧であるため，和文中で全角括弧に切り替えたい場合は `#citepj()` を使うとよいでしょう．
 
 #showybox(
   frame: bluebox,
@@ -57,6 +61,8 @@ Vancouver 方式に変えても構いませんが，学位論文全体を通し�
         [出力], [#citet(<Reynolds:PhilTransRoySoc1883>)],
         [コマンド], [`#citep(<Reynolds:PhilTransRoySoc1883>)`],
         [出力], [#citep(<Reynolds:PhilTransRoySoc1883>)],
+        [コマンド], [`#citepj(<Reynolds:PhilTransRoySoc1883>)`],
+        [出力], [#citepj(<Reynolds:PhilTransRoySoc1883>)],
         [コマンド], [`@Matsukawa:PoF2022,@Reynolds:PhilTransRoySoc1883`],
         [出力], [@Matsukawa:PoF2022,@Reynolds:PhilTransRoySoc1883],
         [コマンド], [`#citen(<Matsukawa:PoF2022>,<Reynolds:PhilTransRoySoc1883>)`],
@@ -65,6 +71,8 @@ Vancouver 方式に変えても構いませんが，学位論文全体を通し�
         [出力], [#citet(<Matsukawa:PoF2022>,<Reynolds:PhilTransRoySoc1883>)],
         [コマンド], [`#citep(<Matsukawa:PoF2022>,<Reynolds:PhilTransRoySoc1883>)`],
         [出力], [#citep(<Matsukawa:PoF2022>,<Reynolds:PhilTransRoySoc1883>)],
+        [コマンド], [`#citepj(<Matsukawa:PoF2022>,<Reynolds:PhilTransRoySoc1883>)`],
+        [出力], [#citepj(<Matsukawa:PoF2022>,<Reynolds:PhilTransRoySoc1883>)],
         table.hline(),
       )
     ]
